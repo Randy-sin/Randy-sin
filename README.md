@@ -1,27 +1,31 @@
+<!--
+  [INPUT]: 依赖 randyxian.com 的当前个人定位、项目、经历与写作信息
+  [OUTPUT]: 对外提供 GitHub 个人主页简介及主要作品入口
+  [POS]: GitHub 身份的内容源，以当前 AI 研究与产品实践为主线，历史 iOS 作品为旁证
+  [PROTOCOL]: 变更时更新此头部，然后检查 AGENTS.md
+-->
+
 # Randy Xian
 
-AI-native developer in Hong Kong.
+18-year-old AI-native builder and independent researcher in Hong Kong. Previously at Kimi (Moonshot AI).
 
-I build iOS apps, web products, and experiments around what AI can actually do over time: where it helps, where it breaks, and what it changes about how people ship.
+I explore what AI agents actually do to software over time—where they help, where they fail, and how we can evaluate the codebases they leave behind. I also build small products to test those ideas in the real world.
 
 [Website](https://randyxian.com) · [Writing](https://randyxian.com/blog) · [X](https://x.com/Randyxian) · [YouTube](https://www.youtube.com/@Randy) · [Email](mailto:randyxian08@gmail.com)
 
-## Selected work
+## Current work
 
-- [DriftBench](https://github.com/Randy-sin/driftbench) - benchmark for measuring code entropy resistance in AI coding agents during long-term software evolution.
-- [ScholarClaw](https://github.com/Randy-sin/ScholarClaw) - research automation engine from plain-text direction to paper draft, experiments, and Overleaf-ready output.
-- [EmoEase](https://github.com/Randy-sin/Emo) - iOS app for emotion logging and short breathing-guided resets.
-- [File2Web](https://github.com/Randy-sin/file2web) - tool for turning text into a clean, shareable web page. Live at [file2web.vercel.app](https://file2web.vercel.app).
-- [DSE Speaking](https://github.com/Randy-sin/dsespeakingweb) - speaking practice platform built around a real student workflow.
+- [DriftBench](https://github.com/randyxian08/driftbench) — a benchmark for measuring code entropy resistance during long-term, agent-driven software evolution.
+- [ScholarClaw](https://github.com/randyxian08/ScholarClaw) — an open research automation engine that turns a plain-text direction into experiments, a paper draft, and Overleaf-ready output.
+- [DSE Speaking](https://github.com/randyxian08/dsespeakingweb) — an AI oral-exam assistant designed around the real Hong Kong DSE speaking workflow.
+- [File2Web](https://github.com/randyxian08/file2web) — a small tool that turns text into a clean, shareable web page.
+
+## Earlier apps
+
+Before focusing on agents and AI-native products, I shipped iOS apps including EmoEase, Niuma Clock, and Emotion Galaxy. Together they reached the App Store charts, more than 50,000 downloads, and a Swift Student Challenge Distinguished Winner award. They are proof of how I learned to ship—not my current focus.
 
 ## Recent writing
 
-- [Why AI Coding Agents Fail at Long-Term Maintenance](https://randyxian.com/blog/driftbench)
 - [I Tricked Claude Into Fighting Its Own Safety Training](https://randyxian.com/blog/i-tricked-claude)
-- [The Second Half of the Attention Revolution](https://randyxian.com/blog/the-second-half-of-the-attention-revolution)
-
-## Right now
-
-- Building with AI and writing about it.
-- Exploring agent evaluation, long-term code quality drift, and how we should judge AI-assisted software work.
-- Shipping small, opinionated products instead of waiting for perfect plans.
+- [Why AI Coding Agents Fail at Long-Term Maintenance](https://randyxian.com/blog/driftbench)
+- [The Second Half of the Attention Revolution](https://randyxian.com/blog/attention-revolution)
